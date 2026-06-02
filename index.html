@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuizMaster</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- START SCREEN -->
+     <div id="start-screen" class="card">
+
+  <div class="logo-area">
+      <div class="brain-icon">🧠</div>
+      <h1>QuizMaster</h1>
+  </div>
+
+
+  <h2 class="welcome-title">
+      Uji Pengetahuanmu!
+  </h2>
+
+  <p class="subtitle">
+      Belajar, berlatih, dan raih skor terbaikmu melalui quiz interaktif.
+  </p>
+
+  <div class="input-group">
+      <label>Nama Peserta</label>
+      <input
+          type="text"
+          id="username"
+          placeholder="Masukkan nama kamu..."
+      >
+  </div>
+
+
+  <button id="start-btn">
+      ▶ Mulai Quiz
+  </button>
+
+  <div class="highscore-box">
+      🏆 High Score :
+      <span id="high-score">0</span>
+  </div>
+
+</div>
+
+      <!-- QUIZ SCREEN -->
+      <div id="quiz-screen" class="card hidden">
+
+  <div class="quiz-top">
+
+      <div>
+          👤 <span id="player-name"></span>
+      </div>
+
+      <div class="timer-box">
+          ⏰ <span id="timer">15</span>
+      </div>
+
+      <div>
+          ⭐ <span id="score">0</span>
+      </div>
+
+  </div>
+
+  <div class="progress-container">
+      <div id="progress-bar"></div>
+  </div>
+
+  <div class="question-info">
+      <span id="question-number"></span>
+  </div>
+
+  <h2 id="question"></h2>
+
+  <div id="answer-buttons"></div>
+
+  <div class="button-group">
+
+      <button id="prev-btn">
+          ⬅ Sebelumnya
+      </button>
+
+      <button id="next-btn">
+          Selanjutnya ➡
+      </button>
+
+  </div>
+
+</div>
+
+      <!-- RESULT SCREEN -->
+      <div id="result-screen" class="card hidden">
+
+    <div class="result-header">
+
+
+    <h1>Quiz Selesai</h1>
+
+        </div>
+
+    <h2 id="final-score"></h2>
+
+    <p id="message"></p>
+
+    <div id="statistics">
+
+    </div>
+
+    <div class="result-buttons">
+
+        <button id="restart-btn">
+            🔄 Ulangi Quiz
+        </button>
+
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
